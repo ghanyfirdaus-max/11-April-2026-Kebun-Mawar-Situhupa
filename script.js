@@ -151,7 +151,7 @@ document.addEventListener("click",function(e){
 
 const love=document.createElement("div");
 
-love.innerHTML="💙";
+love.innerHTML="🩵";
 
 love.style.position="fixed";
 
